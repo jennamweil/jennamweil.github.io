@@ -1,0 +1,191 @@
+/* ========== 1. RESET ========== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ========== 2. PAGE LAYOUT ========== */
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow: hidden; /* no scrolling */
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;  /* fallback for older browsers */
+  height: 100dvh; /* correct height on phones */
+  background-color: black;
+  font-family: "BBH Bogle", sans-serif;
+}
+
+/* ========== 3. HEADER ========== */
+.header {
+  text-align: left;
+  padding-top: 40px;
+  padding-left: 40px;
+  flex-shrink: 0;
+}
+
+.header h1 {
+  color: white;
+  font-weight: 400; /* BBH Bogle only comes in one weight */
+  text-align: left;
+  font-size: 4rem;
+}
+
+/* ========== 4. PHONE INPUT ========== */
+.input-area {
+  flex: 1 0 auto; /* fills the leftover space */
+  padding-top: 10px; /* was 40px, now closer to the header */
+  padding-left: 80px;
+}
+
+.phone-display {
+  display: inline-block; /* makes the box hug the numbers */
+  color: white;
+  font-size: 2.5rem;
+  letter-spacing: 0.15em;
+  white-space: nowrap;
+  border: 3px solid #9b5de5; /* the purple outline */
+  padding: 10px 20px; /* space between the box and the markers */
+}
+
+.slot {
+  position: relative; /* lets the number sit on top of the dash */
+  display: inline-block;
+}
+
+.digit {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0.1em; /* how high the number hovers above the dash */
+  text-align: center;
+  color: #00bbf9;
+  opacity: 0; /* hidden until the action happens */
+  transition: opacity 0.4s; /* fades in instead of popping in */
+}
+
+/* the "on switch": when the box has the class "show", numbers appear */
+.phone-display.show .digit {
+  opacity: 1;
+}
+
+.phone-row {
+  display: flex;
+  align-items: center; /* lines the button up with the middle of the box */
+  gap: 20px; /* space between the box and the button */
+}
+
+.submit-btn {
+  background-color: #f15bb5;
+  color: black;
+  font-family: inherit; /* uses BBH Bogle instead of the default button font */
+  font-size: 1.25rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.submit-btn:hover {
+  background-color: #00f5d4;
+}
+
+/* ========== 5. BOTTOM PANEL ========== */
+.panel {
+  flex: 0 1 calc(66.67% - 20px); /* two thirds, but it can shrink instead of squeezing the top */
+  margin: 0 20px 20px 20px;
+  background-color: #151515;
+
+  position: relative; /* items are placed inside this box */
+  container-type: size; /* lets item sizes scale with the box itself */
+  overflow: hidden;
+  --k: 1; /* size multiplier (smaller on phones) */
+}
+
+/* every item is placed by its own --dx / --dy numbers */
+.item {
+  position: absolute;
+  left: calc(var(--dx) * 1%);
+  top: calc(var(--dy) * 1%);
+  transform: translate(-50%, -50%) rotate(var(--rot));
+  font-size: calc(var(--fs) * var(--k) * 1cqmin);
+  line-height: 1;
+  white-space: nowrap;
+}
+
+/* sizes */
+.s1 { --fs: 6; }
+.s2 { --fs: 8; }
+.s3 { --fs: 10; }
+.s4 { --fs: 12; }
+.s5 { --fs: 15; }
+
+/* rotations (every 30 degrees) */
+.r1  { --rot: 0deg; }
+.r2  { --rot: 30deg; }
+.r3  { --rot: 60deg; }
+.r4  { --rot: 90deg; }
+.r5  { --rot: 120deg; }
+.r6  { --rot: 150deg; }
+.r7  { --rot: 180deg; }
+.r8  { --rot: 210deg; }
+.r9  { --rot: 240deg; }
+.r10 { --rot: 270deg; }
+.r11 { --rot: 300deg; }
+.r12 { --rot: 330deg; }
+
+/* colors */
+.c1 { color: #9b5de5; }
+.c2 { color: #f15bb5; }
+.c3 { color: #00f5d4; }
+.c4 { color: #00bbf9; }
+.c5 { color: #fee440; }
+
+/* ========== 6. PHONE SIZE (400px and smaller) ========== */
+@media (max-width: 600px) {
+  .header {
+    padding-top: 24px;
+    padding-left: 20px;
+  }
+
+  .header h1 {
+    font-size: 2.5rem;
+  }
+
+  .input-area {
+    padding-top: 8px;
+    padding-left: 20px; /* smaller indent so the box and button fit */
+  }
+
+  .phone-row {
+    flex-wrap: wrap; /* the button drops below the box if there's no room */
+    gap: 10px;
+  }
+
+  .phone-display {
+    font-size: 1.5rem;
+    padding: 8px 14px;
+  }
+
+  .submit-btn {
+    font-size: 1rem;
+    padding: 8px 12px;
+  }
+
+  /* panel: smaller margins, smaller items, phone positions */
+  .panel {
+    flex: 0 1 calc(66.67% - 12px);
+    margin: 0 12px 12px 12px;
+    --k: 0.75;
+  }
+
+  .item {
+    left: calc(var(--px) * 1%);
+    top: calc(var(--py) * 1%);
+  }
+}
