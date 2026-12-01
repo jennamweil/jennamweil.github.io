@@ -173,19 +173,4 @@ body {
   }
 
   .submit-btn {
-    font-size: 1rem;
-    padding: 8px 12px;
-  }
-
-  /* panel: smaller margins, smaller items, phone positions */
-  .panel {
-    flex: 0 1 calc(66.67% - 12px);
-    margin: 0 12px 12px 12px;
-    --k: 0.75;
-  }
-
-  .item {
-    left: calc(var(--px) * 1%);
-    top: calc(var(--py) * 1%);
-  }
-}
+    fo
