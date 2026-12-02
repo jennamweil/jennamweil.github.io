@@ -51,4 +51,20 @@ panel.addEventListener("click", function (event) {
   const shuffled = spots.slice();
   shuffle(shuffled);
 
-  for (let i = 
+  for (let i = 0; i < items.length; i++) {
+    const item = items[i];
+
+    const n = Math.floor(Math.random() * 5) + 1;
+    item.classList.remove("c1", "c2", "c3", "c4", "c5");
+    item.classList.add("c" + n);
+
+    const spot = shuffled[i];
+    item.style.setProperty("--dx", spot.dx);
+    item.style.setProperty("--dy", spot.dy);
+    item.style.setProperty("--px", spot.px);
+    item.style.setProperty("--py", spot.py);
+
+    item.classList.remove("s1", "s2", "s3", "s4", "s5");
+    item.classList.add(spot.size);
+  }
+});
