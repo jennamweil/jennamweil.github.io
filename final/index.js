@@ -1,0 +1,53 @@
+const panel = document.querySelector(".panel");
+const items = document.querySelectorAll(".item");
+
+function getSizeClass(item) {
+  for (let i = 1; i <= 5; i++) {
+    if (item.classList.contains("s" + i)) {
+      return "s" + i;
+    }
+  }
+}
+
+const spots = [];
+for (let i = 0; i < items.length; i++) {
+  const item = items[i];
+  spots.push({
+    dx: item.style.getPropertyValue("--dx"),
+    dy: item.style.getPropertyValue("--dy"),
+    px: item.style.getPropertyValue("--px"),
+    py: item.style.getPropertyValue("--py"),
+    size: getSizeClass(item)
+  });
+}
+
+function shuffle(list) {
+  for (let i = list.length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    const temp = list[i];
+    list[i] = list[j];
+    list[j] = temp;
+  }
+}
+
+panel.addEventListener("click", function () {
+  const shuffled = spots.slice();
+  shuffle(shuffled);
+
+  for (let i = 0; i < items.length; i++) {
+    const item = items[i];
+
+    const n = Math.floor(Math.random() * 5) + 1;
+    item.classList.remove("c1", "c2", "c3", "c4", "c5");
+    item.classList.add("c" + n);
+
+    const spot = shuffled[i];
+    item.style.setProperty("--dx", spot.dx);
+    item.style.setProperty("--dy", spot.dy);
+    item.style.setProperty("--px", spot.px);
+    item.style.setProperty("--py", spot.py);
+
+    item.classList.remove("s1", "s2", "s3", "s4", "s5");
+    item.classList.add(spot.size);
+  }
+});
