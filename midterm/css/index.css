@@ -1,0 +1,85 @@
+:root {
+            /* Color Palette - 5 Core Colors */
+            --color-primary: #00798c;     /* Teal */
+            --color-secondary: #30638e;   /* Baltic Blue */
+            --color-accent: #d1495b;      /* Amaranth */
+            --color-neutral: #003d5b;     /* Yale Blue */
+            --color-highlight: #edae49;   /* Honey Bronze  */
+            
+            /* Derived Colors for Flexibility */
+            --color-background: color-mix(in srgb, var(--color-neutral) 10%, white);
+            --color-text-dark: var(--color-neutral);
+            --color-text-light: white;
+
+            /* Typography */
+            --font-primary: 'Geist Pixel', -apple-system, BlinkMacSystemFont, sans-serif;
+            --font-secondary: 'Geist', monospace;
+
+            /* Spacing System */
+            --spacing-xs: 0.5rem;
+            --spacing-sm: 1rem;
+            --spacing-md: 1.5rem;
+            --spacing-lg: 2rem;
+            --spacing-xl: 3rem;
+
+            /* Border Radius */
+            --radius-sm: 4px;
+            --radius-md: 8px;
+            --radius-lg: 12px;
+        }
+
+         * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+    nav {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    padding: 20px;
+    background-color: color-mix(in srgb, var(--color-neutral) 30%, white);
+        }
+
+    nav > ul {
+    display: flex;
+    justify-content: right;
+    gap: 50px;
+    list-style: none;
+        }
+
+    nav a {
+    color: var(--color-text-dark);
+    text-decoration: none;
+    font-weight: bold;
+        }
+
+    nav a:hover,
+    nav a[aria-current="page"] {
+    text-decoration: underline;
+        }
+
+    nav ul,
+    nav li {
+    margin: 0;
+    padding: 0;}
+
+    .nav-logo {
+    position: absolute;
+    left: 20px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: block;
+    height: 50px;
+    width: auto;
+        }
+
+    body {
+     font-family: var(--font-primary);
+        line-height: 1.6;
+        background-color: var(--color-background);
+        color: var(--color-text-dark);
+       padding: var(--spacing-xl);
+        }
