@@ -125,6 +125,12 @@ body {
 .s4 { --fs: 12; }
 .s5 { --fs: 15; }
 
+/* underlines for 6 &amp; 9 */
+.item.mark {
+  text-decoration: underline;
+  text-underline-offset: 0.1em;
+}
+
 /* rotations (every 30 degrees) */
 .r1  { --rot: 0deg; }
 .r2  { --rot: 30deg; }

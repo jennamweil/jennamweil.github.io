@@ -1,5 +1,14 @@
 const panel = document.querySelector(".panel");
 const items = document.querySelectorAll(".item");
+const phoneDisplay = document.querySelector(".phone-display");
+const digitSpots = document.querySelectorAll(".digit");
+
+let nextSlot = 0;
+
+for (let i = 0; i < digitSpots.length; i++) {
+  digitSpots[i].textContent = "";
+}
+phoneDisplay.classList.add("show");
 
 function getSizeClass(item) {
   for (let i = 1; i <= 5; i++) {
@@ -30,7 +39,15 @@ function shuffle(list) {
   }
 }
 
-panel.addEventListener("click", function () {
+panel.addEventListener("click", function (event) {
+  const clicked = event.target
+  const text = clicked.textContent;
+
+    if (clicked.classList.contains("item") && text >= "0" && text <= "9" && nextSlot < digitSpots.length) {
+    digitSpots[nextSlot].textContent = text;
+    nextSlot++;
+  }
+  
   const shuffled = spots.slice();
   shuffle(shuffled);
 
