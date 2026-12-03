@@ -86,5 +86,5 @@ submitBtn.addEventListener("click", function () {
 const replayBtn = document.querySelector(".replay-btn");
 
 replayBtn.addEventListener("click", function () {
-  startPage.classList.add("open");
+   location.reload();
 });

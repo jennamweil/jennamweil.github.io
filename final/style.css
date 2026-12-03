@@ -65,8 +65,8 @@ body {
 /* ========== 3. HEADER ========== */
 .header {
   text-align: left;
-  padding-top: 40px;
-  padding-left: 40px;
+  padding-top: 10px;
+  padding-left: 80px;
   flex-shrink: 0;
 }
 
@@ -82,6 +82,7 @@ body {
   flex: 1 0 auto; /* fills the leftover space */
   padding-top: 10px; /* was 40px, now closer to the header */
   padding-left: 80px;
+  justify-content: center;
 }
 
 .phone-display {
@@ -90,8 +91,6 @@ body {
   font-size: 2.5rem;
   letter-spacing: 0.15em;
   white-space: nowrap;
-  border: 3px solid #9b5de5; /* the purple outline */
-  padding: 10px 20px; /* space between the box and the markers */
 }
 
 .slot {
@@ -118,7 +117,7 @@ body {
 .phone-row {
   display: flex;
   align-items: center; /* lines the button up with the middle of the box */
-  gap: 20px; /* space between the box and the button */
+  gap: 100px; /* space between the box and the button */
 }
 
 .submit-btn {
@@ -136,9 +135,17 @@ body {
   background-color: #fee440;
 }
 
+.top-row {
+  display: flex;
+  flex-direction: row;
+  align-items: center; 
+  gap: 20px;
+  padding-bottom: 20px;
+}
+
 /* ========== 5. BOTTOM PANEL ========== */
 .panel {
-  flex: 0 1 calc(66.67% - 20px); /* two thirds, but it can shrink instead of squeezing the top */
+  flex: 0 1 calc(90% - 20px); /* two thirds, but it can shrink instead of squeezing the top */
   margin: 0 20px 20px 20px;
   background-color: #151515;
 
@@ -212,7 +219,7 @@ body {
 
   .phone-row {
     flex-wrap: wrap; /* the button drops below the box if there's no room */
-    gap: 10px;
+    gap: 1px;
   }
 
   .phone-display {
@@ -225,9 +232,14 @@ body {
     padding: 8px 12px;
   }
 
+  .top-row {
+    flex-direction: column;
+    align-items: flex-start; /* lines the button up with the left of the box */
+  }
+
   /* panel: smaller margins, smaller items, phone positions */
   .panel {
-    flex: 0 1 calc(66.67% - 12px);
+    flex: 0 1 calc(90% - 12px);
     margin: 0 12px 12px 12px;
     --k: 0.75;
   }
@@ -260,6 +272,13 @@ body {
 .end-page h1 {
   font-weight: 400;
   font-size: 10rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+}
+
+.end-page h2 {
+  font-weight: 400;
+  font-size: 3rem;
+  color: #9b5de5;
   letter-spacing: 0.05rem; /* space between the letters */
 }
 
