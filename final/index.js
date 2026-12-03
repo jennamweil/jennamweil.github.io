@@ -1,3 +1,10 @@
+const enterBtn = document.querySelector(".enter-btn");
+const startPage = document.querySelector(".start-page");
+
+enterBtn.addEventListener("click", function () {
+  startPage.classList.add("hide");
+});
+
 const panel = document.querySelector(".panel");
 const items = document.querySelectorAll(".item");
 const phoneDisplay = document.querySelector(".phone-display");
@@ -67,4 +74,17 @@ panel.addEventListener("click", function (event) {
     item.classList.remove("s1", "s2", "s3", "s4", "s5");
     item.classList.add(spot.size);
   }
+});
+
+const submitBtn = document.querySelector(".submit-btn");
+const endPage = document.querySelector(".end-page");
+
+submitBtn.addEventListener("click", function () {
+  endPage.classList.add("open");
+});
+
+const replayBtn = document.querySelector(".replay-btn");
+
+replayBtn.addEventListener("click", function () {
+  startPage.classList.add("open");
 });

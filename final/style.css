@@ -21,6 +21,47 @@ body {
   font-family: "BBH Bogle", sans-serif;
 }
 
+.start-page {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  color: white;
+  display: flex; 
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+  padding: 20px;
+  z-index: 20;
+}
+
+.start-page.hide {
+  display: none;
+}
+
+.start-page h1 {
+  font-weight: 400;
+  font-size: 6rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+}
+
+.enter-btn {
+ background-color: #f15bb5;
+  color: black;
+  font-family: inherit; /* uses BBH Bogle instead of the default button font */
+  font-size: 3rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.enter-btn:hover {
+  background-color: #00f5d4;
+}
+
 /* ========== 3. HEADER ========== */
 .header {
   text-align: left;
@@ -81,7 +122,7 @@ body {
 }
 
 .submit-btn {
-  background-color: #f15bb5;
+  background-color: #00f5d4;
   color: black;
   font-family: inherit; /* uses BBH Bogle instead of the default button font */
   font-size: 1.25rem;
@@ -92,7 +133,7 @@ body {
 }
 
 .submit-btn:hover {
-  background-color: #00f5d4;
+  background-color: #fee440;
 }
 
 /* ========== 5. BOTTOM PANEL ========== */
@@ -154,6 +195,7 @@ body {
 
 /* ========== 6. PHONE SIZE (400px and smaller) ========== */
 @media (max-width: 600px) {
+
   .header {
     padding-top: 24px;
     padding-left: 20px;
@@ -194,4 +236,48 @@ body {
     left: calc(var(--px) * 1%);
     top: calc(var(--py) * 1%);
   }
+}
+
+.end-page {
+  display: none; 
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background-color: black;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  text-align: center;
+  padding: 20px;
+  z-index: 20;
+}
+
+.end-page.open {
+  display: flex;
+}
+
+.end-page h1 {
+  font-weight: 400;
+  font-size: 10rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+}
+
+.replay-btn {
+ background-color: #fee440;
+  color: black;
+  font-family: inherit; /* uses BBH Bogle instead of the default button font */
+  font-size: 1.5rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.replay-btn:hover {
+  background-color: #00bbf9;
+}
+
+.start-page.open {
+  display: flex;
 }
