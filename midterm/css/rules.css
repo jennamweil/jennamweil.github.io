@@ -35,7 +35,7 @@
         }
 
      body {
-     font-family: var(--font-primary);
+     font-family: var(--font-secondary);
         line-height: 1.6;
         background-color: var(--color-background);
         color: var(--color-text-dark);
@@ -59,6 +59,7 @@
 
     nav a {
     color: var(--color-text-dark);
+    font-family: var(--font-primary);
     text-decoration: none;
     font-weight: bold;
         }
@@ -94,7 +95,55 @@
 
     .hero-title h1 {
         font-family: var(--font-primary);
-        font-size: 4rem;
+        font-size: 5rem;
         padding-top: 50px;
     }
+
+    .intro h2, .rules h2, .policies h2 {
+        font-family: var(--font-primary);
+        font-size:3rem;
+    }
+
+    .intro p{
+        font-size: 2.5rem;
+    }
+
+    .intro {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    }
+
+    .rule-gif {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    margin-left: 300px;
+    }
+
+    .rules {
+    margin-top: 20px;
+    margin-left: 50px;
+    margin-bottom: 20px;
+    }
+
+    .policies {
+        padding: 20px;
+        margin-left: 50px;
+    }
+
+    .materials {
+     padding: 20px;
+    }
+
+    footer {
+    background-color: var(--color-neutral);
+    color: white;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
 
