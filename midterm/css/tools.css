@@ -35,7 +35,7 @@
         }
 
      body {
-     font-family: var(--font-primary);
+     font-family: var(--font-secondary);
         line-height: 1.6;
         background-color: var(--color-background);
         color: var(--color-text-dark);
@@ -59,6 +59,7 @@
 
     nav a {
     color: var(--color-text-dark);
+    font-family: var(--font-primary);
     text-decoration: none;
     font-weight: bold;
         }
@@ -74,7 +75,7 @@
     padding: 0;
     }
 
-    .nav-logo {
+     .nav-logo {
     position: absolute;
     left: 20px;
     top: 50%;
@@ -83,6 +84,7 @@
     height: 50px;
     width: auto;
         }
+
 
     .hero-title {
         position: relative;
@@ -96,4 +98,77 @@
         font-family: var(--font-primary);
         font-size: 4rem;
         padding-top: 50px;
+        color: green;
     }
+
+     .intro {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .intro h2 {
+        font-family: var(--font-primary);
+        color: yellowgreen;
+        font-size: 2rem;
+        margin-bottom: 10px;
+    }
+
+    .info {
+    display: flex;
+    gap: 300px;
+    padding: 20px;
+    }
+
+    aside {
+    display: flex;
+    flex-direction: column;
+    gap: 100px;
+    margin-top: 50px;
+    }
+
+    aside h3 {
+    width: 220px;
+    height: 220px;
+    border-radius: 50%;
+    box-sizing: border-box;
+    padding: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    }
+
+    aside .light {
+    background-color: yellowgreen;
+    }
+
+    aside .dark {
+    background-color: green;
+    }
+
+    .general-tools h2 {
+    font-family: var(--font-primary);
+    text-align: center;
+    }
+
+    .tools-image {
+    width: 400px;
+    height: 300px;
+    object-fit: cover;
+    margin-top: 150px;
+    }
+
+.materials {
+     padding: 20px;
+    }
+
+footer {
+    background-color: var(--color-neutral);
+    color: white;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
