@@ -66,29 +66,29 @@ body {
 .header {
   text-align: left;
   padding-top: 10px;
-  padding-left: 80px;
+  padding-left: 0;
   flex-shrink: 0;
 }
 
 .header h1 {
   color: white;
   font-weight: 400; /* BBH Bogle only comes in one weight */
-  text-align: left;
-  font-size: 4rem;
+  text-align: center;
+  font-size: 2.5rem;
 }
 
 /* ========== 4. PHONE INPUT ========== */
 .input-area {
-  flex: 1 0 auto; /* fills the leftover space */
+  flex: 0 0 auto;
   padding-top: 10px; /* was 40px, now closer to the header */
-  padding-left: 80px;
+  padding-left: 0;
   justify-content: center;
 }
 
 .phone-display {
   display: inline-block; /* makes the box hug the numbers */
   color: white;
-  font-size: 2.5rem;
+  font-size: 1.5rem;
   letter-spacing: 0.15em;
   white-space: nowrap;
 }
@@ -117,7 +117,7 @@ body {
 .phone-row {
   display: flex;
   align-items: center; /* lines the button up with the middle of the box */
-  gap: 100px; /* space between the box and the button */
+  gap: 30px; /* space between the box and the button */
 }
 
 .submit-btn {
@@ -137,7 +137,8 @@ body {
 
 .top-row {
   display: flex;
-  flex-direction: row;
+  flex-wrap: wrap;
+   justify-content: center;
   align-items: center; 
   gap: 20px;
   padding-bottom: 20px;
@@ -152,14 +153,14 @@ body {
   position: relative; /* items are placed inside this box */
   container-type: size; /* lets item sizes scale with the box itself */
   overflow: hidden;
-  --k: 1; /* size multiplier (smaller on phones) */
+   --k: 0.6; /* size multiplier (smaller on phones) */
 }
 
 /* every item is placed by its own --dx / --dy numbers */
 .item {
   position: absolute;
-  left: calc(var(--dx) * 1%);
-  top: calc(var(--dy) * 1%);
+  left: calc(3cqmin + var(--dx) * (100% - 6cqmin) / 100);
+  top: calc(3cqmin + var(--dy) * (100% - 6cqmin) / 100);
   transform: translate(-50%, -50%) rotate(var(--rot));
   font-size: calc(var(--fs) * var(--k) * 1cqmin);
   line-height: 1;
@@ -241,12 +242,12 @@ body {
   .panel {
     flex: 0 1 calc(90% - 12px);
     margin: 0 12px 12px 12px;
-    --k: 0.75;
+      --k: 0.5;
   }
 
   .item {
-    left: calc(var(--px) * 1%);
-    top: calc(var(--py) * 1%);
+    left: calc(3cqmin + var(--px) * (100% - 6cqmin) / 100);
+    top: calc(3cqmin + var(--py) * (100% - 6cqmin) / 100);
   }
 }
 
