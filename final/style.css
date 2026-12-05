@@ -249,6 +249,15 @@ body {
     left: calc(3cqmin + var(--px) * (100% - 6cqmin) / 100);
     top: calc(3cqmin + var(--py) * (100% - 6cqmin) / 100);
   }
+
+  .end-page h2 {
+    font-size: 1.5rem;
+  }
+
+  #final-number {
+    display: block;
+    white-space: nowrap;
+  }
 }
 
 .end-page {
@@ -272,7 +281,7 @@ body {
 
 .end-page h1 {
   font-weight: 400;
-  font-size: 10rem;
+  font-size: 12vw;
   letter-spacing: 0.05rem; /* space between the letters */
 }
 
@@ -287,17 +296,4 @@ body {
  background-color: #fee440;
   color: black;
   font-family: inherit; /* uses BBH Bogle instead of the default button font */
-  font-size: 1.5rem;
-  letter-spacing: 0.05rem; /* space between the letters */
-  border: none;
-  padding: 10px 20px;
-  cursor: pointer;
-}
-
-.replay-btn:hover {
-  background-color: #00bbf9;
-}
-
-.start-page.open {
-  display: flex;
-}
+  font-size

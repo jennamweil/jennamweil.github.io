@@ -78,13 +78,26 @@ panel.addEventListener("click", function (event) {
 
 const submitBtn = document.querySelector(".submit-btn");
 const endPage = document.querySelector(".end-page");
+const finalNumber = document.getElementById("final-number");
 
 submitBtn.addEventListener("click", function () {
-  endPage.classList.add("open");
+  if (nextSlot === digitSpots.length) {
+    let numberText = "";
+
+    for (let i = 0; i < digitSpots.length; i++) {
+      numberText = numberText + digitSpots[i].textContent;
+      if (i === 2 || i === 5) {
+        numberText = numberText + "-";
+      }
+    }
+    
+    finalNumber.textContent = numberText;
+    endPage.classList.add("open");
+  }
 });
 
 const replayBtn = document.querySelector(".replay-btn");
 
 replayBtn.addEventListener("click", function () {
-   location.reload();
+  location.reload();
 });
