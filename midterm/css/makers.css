@@ -35,7 +35,7 @@
         }
 
     body {
-     font-family: var(--font-primary);
+     font-family: var(--font-secondary);
         line-height: 1.6;
         background-color: var(--color-background);
         color: var(--color-text-dark);
@@ -59,6 +59,7 @@
 
     nav a {
     color: var(--color-text-dark);
+    font-family: var(--font-primary);
     text-decoration: none;
     font-weight: bold;
         }
@@ -94,8 +95,76 @@
 
     .hero-title h1 {
         font-family: var(--font-primary);
-        font-size: 4rem;
+        font-size: 5rem;
         padding-top: 50px;
     }
+
+     .intro {
+        text-align: center;
+        padding: 20px;
+    }
+
+    .intro h2 {
+        font-family: var(--font-primary);
+        font-size: 3rem;
+        margin-bottom: 10px;
+    }
+
+   .director h1, .staff h1, .volunteers h1, .past h1 {
+    font-family: var(--font-primary);
+    font-size: 2.5rem;
+    text-align: center;
+    margin-bottom: 20px;
+    }
+
+    .director h1{
+        color: var(--color-primary);
+    }
+
+    .staff h1 {
+        color: var(--color-accent);
+    }
+
+    .volunteers h1 {
+        color: var(--color-highlight);
+    }
+
+    .past h1 {
+        color: black;
+    }
+
+    .director h2, .staff h2, .volunteers h2, .past h2 {
+    font-family: var(--font-primary);
+    font-size: 2rem;
+    }
+
+    .director, .staff, .volunteers, .past {
+        display: flow-root;
+    }
+
+    .director-img, .staff-img, .volunteers-img, .past-img {
+    float: left;
+    width: 400px;
+    height: 400px;
+    object-fit: cover;
+    margin-top: 30px;
+    margin-left: 100px;
+    margin-right: 50px;
+    margin-bottom: 20px;
+    }
+
+     .materials {
+     padding: 20px;
+    }
+
+    footer {
+    background-color: var(--color-neutral);
+    color: white;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+    }
+
+
 
 
