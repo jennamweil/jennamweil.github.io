@@ -166,29 +166,4 @@
         visibility: hidden;
     }
 
-    .director-img, .staff-img, .volunteers-img, .past-img {
-    float: left;
-    width: 400px;
-    height: 400px;
-    object-fit: cover;
-    margin-top: 30px;
-    margin-left: 100px;
-    margin-right: 50px;
-    margin-bottom: 20px;
-    }
-
-     .materials {
-     padding: 30px;
-    }
-
-    footer {
-    background-color: var(--color-neutral);
-    color: white;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-    }
-
-
-
-
+    .director-img, .staff-img, .voluntee

@@ -84,20 +84,4 @@ submitBtn.addEventListener("click", function () {
   if (nextSlot === digitSpots.length) {
     let numberText = "";
 
-    for (let i = 0; i < digitSpots.length; i++) {
-      numberText = numberText + digitSpots[i].textContent;
-      if (i === 2 || i === 5) {
-        numberText = numberText + "-";
-      }
-    }
-    
-    finalNumber.textContent = numberText;
-    endPage.classList.add("open");
-  }
-});
-
-const replayBtn = document.querySelector(".replay-btn");
-
-replayBtn.addEventListener("click", function () {
-  location.reload();
-});
+    for (let i = 0; i < digitSpots.length; i+

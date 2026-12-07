@@ -260,11 +260,4 @@
  padding: 30px;
 }
 
-footer {
-    background-color: var(--color-neutral);
-    color: white;
-    justify-content: center;
-    text-align: center;
-    padding: 20px;
-}
-
+footer
