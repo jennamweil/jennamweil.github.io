@@ -196,3 +196,80 @@
 
 .materials {
      padding: 30px;
+    }
+
+footer {
+    background-color: var(--color-neutral);
+    color: white;
+    justify-content: center;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    nav {
+        padding: 10px;
+        position: sticky;
+    }
+
+    nav > ul {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px 20px;
+    }
+
+    .nav-logo {
+        position: static;
+        transform: none;
+        margin: 0 auto 10px auto;
+    }
+
+    .hero-title {
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .hero-title h1 {
+        font-size: 2.5rem;
+        padding-top: 30px;
+    }
+
+    .info {
+        flex-direction: column;
+        gap: 20px;
+        padding: 15px;
+    }
+
+    aside {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+        margin-left: 0;
+    }
+
+    aside h3 {
+        width: 150px;
+        height: 150px;
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+
+    .general-tools h2 {
+        margin-left: 0;
+        font-size: 1.5rem;
+    }
+
+    .general-tools ul {
+        column-count: 1;
+        margin: 10px auto 0 auto;
+        padding-left: 20px;
+    }
+
+    .tools-image {
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+    }
+}
+
