@@ -112,6 +112,19 @@
         margin-bottom: 10px;
     }
 
+     a {
+        color: var(--color-primary);
+    }
+
+    a:hover {
+        color: var(--color-accent);
+    }
+
+    a:visited {
+        color: var(--color-neutral);
+    }
+
+
     .info {
     display: flex;
     gap: 100px;

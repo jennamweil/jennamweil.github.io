@@ -99,6 +99,19 @@
         padding-top: 50px;
     }
 
+     a {
+        color: var(--color-primary);
+    }
+
+    a:hover {
+        color: var(--color-accent);
+    }
+
+    a:visited {
+        color: var(--color-neutral);
+    }
+
+
     .intro h2, .rules h2, .policies h2 {
         font-family: var(--font-primary);
         font-size:3rem;

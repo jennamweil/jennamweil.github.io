@@ -99,6 +99,19 @@
         padding-top: 50px;
     }
 
+     a {
+        color: var(--color-primary);
+    }
+
+    a:hover {
+        color: var(--color-accent);
+    }
+
+    a:visited {
+        color: var(--color-neutral);
+    }
+
+
      .intro {
         text-align: center;
         padding: 20px;
@@ -138,8 +151,19 @@
     font-size: 2rem;
     }
 
+    .staff h3, .volunteers h3, .past h3 {
+    font-family: var(--font-primary);
+    font-size: 1rem;
+    }
+
     .director, .staff, .volunteers, .past {
         display: flow-root;
+        padding: 20px;
+    }
+
+     .staff hr, .volunteers hr, .past hr {
+        clear: both;
+        visibility: hidden;
     }
 
     .director-img, .staff-img, .volunteers-img, .past-img {
@@ -154,7 +178,7 @@
     }
 
      .materials {
-     padding: 20px;
+     padding: 30px;
     }
 
     footer {
