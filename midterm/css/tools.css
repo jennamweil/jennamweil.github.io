@@ -98,17 +98,16 @@
         font-family: var(--font-primary);
         font-size: 5rem;
         padding-top: 50px;
-        color: green;
     }
 
      .intro {
         text-align: center;
-        padding: 20px;
+        padding: 30px;
     }
 
     .intro h2 {
         font-family: var(--font-primary);
-        color: yellowgreen;
+        color: var(--color-neutral);
         font-size: 3rem;
         margin-bottom: 10px;
     }
@@ -164,9 +163,9 @@
     column-gap: 40px;
     width: fit-content;
     margin: 0 auto;
-    align-content: center;
-    text-align: center;
-    margin-left: 100px;
+    align-content: left;
+    text-align: left;
+    margin-left: 140px;
     margin-top: 10px;
     }
 
@@ -183,7 +182,7 @@
     }
 
 .materials {
-     padding: 20px;
+     padding: 30px;
     }
 
 footer {

@@ -102,7 +102,7 @@
 
     .intro {
         text-align: center;
-        padding: 20px;
+        padding: 30px;
     }
 
     .intro h2 {
@@ -122,7 +122,7 @@
     }
 
     .info-grid article {
-    flex: 0 0 calc((100% - 140px) / 5);
+    flex: 0 0 calc((100% - 140px) / 3);
     box-sizing: border-box;
     min-width: 0;
     margin: 0;
@@ -155,7 +155,7 @@
     }
 
     .who-img, .how-img, .when-img, .what-img {
-    width: 250px;
+    width: 300px;
     height: auto;
     padding: 15px;
     margin-bottom: 20px;
@@ -245,7 +245,7 @@
 }
 
 .materials {
- padding: 20px;
+ padding: 30px;
 }
 
 footer {
