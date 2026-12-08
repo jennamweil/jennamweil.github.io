@@ -296,4 +296,17 @@ body {
  background-color: #fee440;
   color: black;
   font-family: inherit; /* uses BBH Bogle instead of the default button font */
-  font-size
+  font-size: 1.5rem;
+  letter-spacing: 0.05rem; /* space between the letters */
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+}
+
+.replay-btn:hover {
+  background-color: #00bbf9;
+}
+
+.start-page.open {
+  display: flex;
+}
